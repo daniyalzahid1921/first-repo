@@ -1,14 +1,15 @@
-# Program to find the maximum of 2 numbers
+# Program to find the maximum of 10 numbers
 
-# Get input from user
-num1 = float(input("Enter first number: "))
-num2 = float(input("Enter second number: "))
+numbers = []
+
+# Get 10 numbers from user
+for i in range(1, 11):
+    num = float(input(f"Enter number {i}: "))
+    numbers.append(num)
 
 # Find the maximum number
-if num1 > num2:
-    max_num = num1
-else:
-    max_num = num2
+max_num = max(numbers)
 
 # Display result
+print(f"\nThe numbers entered: {numbers}")
 print(f"The maximum number is: {max_num}")
